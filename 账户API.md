@@ -1,12 +1,29 @@
-# 1. 注册账户
-URL: http://app_domain/v1.0/user/sign_up
-
-METHOD: POST
-
-Request params:
-
-`
-{phone_number: mandatory, 用户手机},
-
-{nickname: mandatory, 用户名}
-`
+### 注册账户
+* 请求地址: http://app_domain/v1.0/user/sign_up  
+* 请求方法: POST  
+* 请求参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>是否必填</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>phone_number</td>
+    <td>是</td>
+    <td>int</td>
+    <td>用户手机号</td>
+  </tr>
+  <tr>
+    <td>login_name</td>
+    <td>是</td>
+    <td>string</td>
+    <td>登录名</td>
+  <tr>
+    <td>password</td>
+    <td>是</td>
+    <td>string</td>
+    <td>密码</td>
+  </tr>
+</table>

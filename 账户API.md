@@ -20,6 +20,7 @@
     <td>是</td>
     <td>string</td>
     <td>手机验证码</td>
+  </tr>
   <tr>
     <td>password</td>
     <td>是</td>
@@ -31,5 +32,30 @@
     <td>是</td>
     <td>int</td>
     <td>账户类型（老师/家长）</td>
+  </tr>
+</table>
+
+### 登录账户
+* 请求地址: http://app_domain/v1.0/user/sign_in  
+* 请求方法: POST  
+* 请求参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>是否必填</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>phone_number</td>
+    <td>是</td>
+    <td>int</td>
+    <td>用户手机号</td>
+  </tr>
+  <tr>
+    <td>password</td>
+    <td>是</td>
+    <td>string</td>
+    <td>密码</td>
   </tr>
 </table>

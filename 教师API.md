@@ -16,16 +16,10 @@
     <td>访问令牌</td>
   </tr>
   <tr>
-    <td>max_notif_number</td>
+    <td>max_item_number</td>
     <td>否</td>
     <td>int</td>
     <td>每次返回的最大消息数量（默认为10）</td>
-  </tr>
-  <tr>
-    <td>password</td>
-    <td>是</td>
-    <td>string</td>
-    <td>密码</td>
   </tr>
 </table>  
 
@@ -53,8 +47,8 @@
   </tr>
 </table>  
 
-### 获取消息列表
-* 请求地址: http://app_domain/v1.0/teacher/notif_list  
+### 获取作业列表
+* 请求地址: http://app_domain/v1.0/teacher/homework_list  
 * 请求方法: GET  
 * 请求参数:
 <table>
@@ -71,16 +65,10 @@
     <td>访问令牌</td>
   </tr>
   <tr>
-    <td>max_notif_number</td>
+    <td>max_item_number</td>
     <td>否</td>
     <td>int</td>
-    <td>每次返回的最大消息数量（默认为10）</td>
-  </tr>
-  <tr>
-    <td>password</td>
-    <td>是</td>
-    <td>string</td>
-    <td>密码</td>
+    <td>每次返回的最大作业数量（默认为10）</td>
   </tr>
 </table>  
 
@@ -102,8 +90,8 @@
     <td>错误码（说明具体失败原因）</td>
   </tr>
   <tr>
-    <td>notif_list</td>
+    <td>homework_list</td>
     <td>list</td>
-    <td>消息列表（消息格式待定）</td>
+    <td>作业列表（作业格式待定）</td>
   </tr>
 </table>  

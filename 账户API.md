@@ -19,7 +19,7 @@
     <td>verification_code</td>
     <td>是</td>
     <td>string</td>
-    <td>登录名</td>
+    <td>手机验证码</td>
   <tr>
     <td>password</td>
     <td>是</td>

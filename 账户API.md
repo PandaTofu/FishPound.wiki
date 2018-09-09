@@ -33,6 +33,18 @@
     <td>int</td>
     <td>账户类型（老师/家长）</td>
   </tr>
+  <tr>
+    <td>school_id</td>
+    <td>否</td>
+    <td>int</td>
+    <td>学校ID</td>
+  </tr>
+  <tr>
+    <td>teacher_id</td>
+    <td>否</td>
+    <td>int</td>
+    <td>教师编号(如果是教师类型，则必填)</td>
+  </tr>
 </table>  
 
 * 返回数据:

@@ -101,4 +101,9 @@
     <td>int</td>
     <td>账户类型</td>
   </tr>
+  <tr>
+    <td>access_token</td>
+    <td>int</td>
+    <td>访问令牌</td>
+  </tr>
 </table>  

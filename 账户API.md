@@ -16,7 +16,7 @@
     <td>用户手机号</td>
   </tr>
   <tr>
-    <td>login_name</td>
+    <td>verification_code</td>
     <td>是</td>
     <td>string</td>
     <td>登录名</td>
@@ -25,5 +25,11 @@
     <td>是</td>
     <td>string</td>
     <td>密码</td>
+  </tr>
+  <tr>
+    <td>type</td>
+    <td>是</td>
+    <td>int</td>
+    <td>账户类型（老师/家长）</td>
   </tr>
 </table>

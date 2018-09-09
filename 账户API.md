@@ -33,9 +33,26 @@
     <td>int</td>
     <td>账户类型（老师/家长）</td>
   </tr>
-</table>
-* 返回数据:
+</table>  
 
+* 返回数据:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>result</td>
+    <td>bool</td>
+    <td>结果（成功/失败）</td>
+  </tr>
+  <tr>
+    <td>error_code</td>
+    <td>int</td>
+    <td>错误码（说明具体失败原因）</td>
+  </tr>
+</table>  
 
 ### 登录账户
 * 请求地址: http://app_domain/v1.0/user/sign_in  
@@ -60,4 +77,28 @@
     <td>string</td>
     <td>密码</td>
   </tr>
-</table>
+</table>  
+
+* 返回数据:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>result</td>
+    <td>bool</td>
+    <td>结果（成功/失败）</td>
+  </tr>
+  <tr>
+    <td>error_code</td>
+    <td>int</td>
+    <td>错误码（说明具体失败原因）</td>
+  </tr>
+  <tr>
+    <td>type</td>
+    <td>int</td>
+    <td>账户类型</td>
+  </tr>
+</table>  

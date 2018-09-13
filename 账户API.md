@@ -56,7 +56,7 @@
     <td>密码</td>
   </tr>
   <tr>
-    <td>type</td>
+    <td>account_type</td>
     <td>是</td>
     <td>int</td>
     <td>账户类型（老师/家长）</td>

@@ -127,9 +127,9 @@
     <td>错误码（说明具体失败原因）</td>
   </tr>
   <tr>
-    <td>homework_list</td>
+    <td>homework_id</td>
     <td>list</td>
-    <td>作业列表（作业格式待定）</td>
+    <td>作业ID</td>
   </tr>
 </table>  
 

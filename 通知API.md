@@ -1,6 +1,6 @@
 ### 发布通知
 * 请求地址: http://app_domain/v1.0/teacher/create_notif
-* 请求方法: GET  
+* 请求方法: POST 
 * 请求参数:
 <table>
   <tr>

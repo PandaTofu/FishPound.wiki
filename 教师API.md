@@ -72,6 +72,43 @@
   </tr>
 </table>  
 
+### 发布作业列
+* 请求地址: http://app_domain/v1.0/teacher/homework_list  
+* 请求方法: GET  
+* 请求参数:
+<table>
+  <tr>
+    <th>参数</th>
+    <th>是否必填</th>
+    <th>类型</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td>access_token</td>
+    <td>是</td>
+    <td>int</td>
+    <td>访问令牌</td>
+  </tr>
+  <tr>
+    <td>course</td>
+    <td>是</td>
+    <td>string</td>
+    <td>科目名</td>
+  </tr>
+  <tr>
+    <td>date</td>
+    <td>是</td>
+    <td>string</td>
+    <td>作业日期</td>
+  </tr>
+  <tr>
+    <td>content</td>
+    <td>是</td>
+    <td>string</td>
+    <td>作业内容</td>
+  </tr>
+</table>  
+
 * 返回数据:
 <table>
   <tr>

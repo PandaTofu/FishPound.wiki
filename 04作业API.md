@@ -163,6 +163,12 @@
     <td>发布时间</td>
   </tr>
   <tr>
+    <td>course</td>
+    <td>是</td>
+    <td>string</td>
+    <td>科目名</td>
+  </tr>
+  <tr>
     <td>content</td>
     <td>是</td>
     <td>string</td>
